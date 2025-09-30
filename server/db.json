@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": "1759228101283",
+      "name": "hung",
+      "price": 12,
+      "description": "dẹp vcl",
+      "imageUrl": "https://res.cloudinary.com/deyuvrsv9/image/upload/v1759228016/jlshpuzqip8biajyey5r.jpg"
+    },
+    {
+      "id": "1759228150732",
+      "name": "A80",
+      "price": 12,
+      "description": "quá hoàn hảo",
+      "imageUrl": "https://res.cloudinary.com/deyuvrsv9/image/upload/v1759228016/jlshpuzqip8biajyey5r.jpg"
+    }
+  ]
+}
